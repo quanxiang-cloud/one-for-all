@@ -19,7 +19,7 @@
     "updateSnapshot": "jest --updateSnapshot"
   },
   "dependencies": {
-    "postcss": "8.4.5",
+    "postcss": "8.5.23",
     "postcss-combine-duplicated-selectors": "10.0.3",
     "postcss-discard-comments": "5.1.1",
     "postcss-plugin-sorting": "7.0.2",
